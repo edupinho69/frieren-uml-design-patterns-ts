@@ -1,0 +1,1 @@
+{"version":3,"file":"FinishedState.js","sourceRoot":"","sources":["../src/FinishedState.ts"],"names":[],"mappings":"AAGA,MAAM,OAAO,aAAa;IAEf,QAAQ;IADjB,YACS,QAAgB;wBAAhB,QAAQ;IAAW,CAAC;IAE7B,WAAW,CAAC,OAAgB;QAC1B,OAAO,CAAC,QAAQ,GAAG,KAAK,CAAC;QACzB,OAAO,CAAC,GAAG,CAAC,iBAAiB,GAAG,IAAI,CAAC,QAAQ,GAAG,kBAAkB,CAAC,CAAC;IACtE,CAAC;CACF"}

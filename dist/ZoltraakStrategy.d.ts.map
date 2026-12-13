@@ -1,0 +1,1 @@
+{"version":3,"file":"ZoltraakStrategy.d.ts","sourceRoot":"","sources":["../src/ZoltraakStrategy.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,gBAAgB,CAAC;AAChD,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,qBAAqB,CAAC;AAG1D,qBAAa,gBAAiB,YAAW,cAAc;IAE5C,QAAQ,EAAE,MAAM;IADzB,YACS,QAAQ,EAAE,MAAM,EAAI;IAE7B,MAAM,CAAC,QAAQ,EAAE,SAAS,EAAE,MAAM,EAAE,SAAS,QAU5C;CACF"}

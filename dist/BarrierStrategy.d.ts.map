@@ -1,0 +1,1 @@
+{"version":3,"file":"BarrierStrategy.d.ts","sourceRoot":"","sources":["../src/BarrierStrategy.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,SAAS,EAAE,MAAM,gBAAgB,CAAC;AAChD,OAAO,KAAK,EAAE,cAAc,EAAE,MAAM,qBAAqB,CAAC;AAE1D,qBAAa,eAAgB,YAAW,cAAc;IAE3C,UAAU,EAAE,MAAM;IAD3B,YACS,UAAU,EAAE,MAAM,EAAI;IAE/B,MAAM,CAAC,QAAQ,EAAE,SAAS,EAAE,MAAM,EAAE,SAAS,QAO1C;CACJ"}

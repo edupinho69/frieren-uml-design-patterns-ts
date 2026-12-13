@@ -1,0 +1,1 @@
+{"version":3,"file":"DefensiveSpell.js","sourceRoot":"","sources":["../src/DefensiveSpell.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,MAAM,YAAY,CAAC;AAEnC,MAAM,OAAO,cAAe,SAAQ,KAAK;IAI9B,OAAO;IAHhB,YACE,IAAY,EACZ,MAAc,EACP,OAAe;QAEtB,KAAK,CAAC,IAAI,EAAE,MAAM,CAAC,CAAC;uBAFb,OAAO;IAGhB,CAAC;CACF"}

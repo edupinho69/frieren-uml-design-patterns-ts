@@ -1,0 +1,1 @@
+{"version":3,"file":"OffensiveSpell.js","sourceRoot":"","sources":["../src/OffensiveSpell.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,KAAK,EAAE,MAAM,YAAY,CAAC;AAGnC,MAAM,OAAO,cAAe,SAAQ,KAAK;IAI9B,MAAM;IACN,KAAK;IAJd,YACE,IAAY,EACZ,MAAc,EACP,MAAc,EACd,KAAa;QAEpB,KAAK,CAAC,IAAI,EAAE,MAAM,CAAC,CAAC;sBAHb,MAAM;qBACN,KAAK;IAGd,CAAC;CACF"}
