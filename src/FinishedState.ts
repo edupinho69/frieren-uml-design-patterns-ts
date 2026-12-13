@@ -7,6 +7,6 @@ export class FinishedState implements JourneyState {
 
   handleState(journey: Journey){
     journey.isActive = false;
-    console.log("Journey ended. " + this.duration + " days of journey");
+    console.log("Journey ended. " + this.duration + " days of journey.");
   }
 }
