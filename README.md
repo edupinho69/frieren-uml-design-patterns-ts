@@ -1,6 +1,6 @@
 # Frieren: Beyond Journey's End — UML & Design Patterns in TypeScript
 
-A Medieval Fantasy Object-Oriented Programming (OOP) project inspired by the anime/manga **Frieren: Beyond Journey's End** (*Sousou no Frieren*). Developed for an Object-Oriented Analysis and Design course at **UNIFEI**, this project models a 20-class UML diagram in **Dia** and implements it in **TypeScript** using two behavioral Design Patterns (**Strategy** and **State**).
+A Medieval Fantasy Object-Oriented Programming (OOP) project inspired by the anime/manga **Frieren: Beyond Journey's End** (*Sousou no Frieren*). Developed for an Object-Oriented Analysis and Design course at **UNIFEI**, this project models a 21-class UML diagram in **Dia** and implements it in **TypeScript** using two behavioral Design Patterns (**Strategy** and **State**).
 
 ---
 
